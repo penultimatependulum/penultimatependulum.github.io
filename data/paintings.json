@@ -1,23 +1,37 @@
 [
   {
-    "title": "Tiny Lion Accident",
+    "catalog_id": "PPS-2026-001",
+    "title": "Wonderful Extravagant Octopus",
     "year": 2026,
-    "dimensions": "",
-    "medium": "Pendulum painting on canvas",
-    "status": "Sold",
-    "description": "An original pendulum painting. Additional details and photographs coming soon.",
-    "image": "",
+    "dimensions": "60 × 48 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Private Collection",
+    "description": "Cream-colored looping trajectories sweep across a deep blue ground, with scattered droplets punctuating the intricate pattern.",
+    "image": "assets/paintings/PPS-2026-001.jpg",
     "marketplace_url": "",
     "published": true
   },
   {
-    "title": "Wonderful Extravagant Octopus",
+    "catalog_id": "PPS-2026-002",
+    "title": "Dramatic Walrus Insurance",
     "year": 2026,
-    "dimensions": "",
-    "medium": "Pendulum painting on canvas",
+    "dimensions": "60 × 48 inches",
+    "medium": "Latex paint on canvas",
     "status": "Private Collection",
-    "description": "An original pendulum painting held in the studio's private collection. Photograph coming soon.",
-    "image": "",
+    "description": "Interwoven green and white trajectories form sweeping curves across a dark ground.",
+    "image": "assets/paintings/PPS-2026-002.jpg",
+    "marketplace_url": "",
+    "published": true
+  },
+  {
+    "catalog_id": "PPS-2026-003",
+    "title": "Tiny Lion Accident",
+    "year": 2026,
+    "dimensions": "60 × 48 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Sold",
+    "description": "Fine green and dark lines intersect across a soft pink ground, creating an intricate geometric pattern.",
+    "image": "assets/paintings/PPS-2026-003.jpg",
     "marketplace_url": "",
     "published": true
   }
