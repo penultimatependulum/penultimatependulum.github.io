@@ -1,5 +1,5 @@
 // Replace with your studio's exact Instagram profile URL when ready.
-const INSTAGRAM_URL = 'https://www.instagram.com/';
+const INSTAGRAM_URL = 'https://www.instagram.com/penultimatependulum';
 const gallery = document.getElementById('gallery-grid');
 const dialog = document.getElementById('art-dialog');
 const dialogContent = document.getElementById('dialog-content');
