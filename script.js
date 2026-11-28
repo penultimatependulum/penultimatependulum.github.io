@@ -37,8 +37,12 @@ function setView(scaled){
   scaleButton.setAttribute('aria-pressed',String(scaled));
   scaleNote.hidden=!scaled;
 }
-galleryButton.addEventListener('click',()=>setView(false));
-scaleButton.addEventListener('click',()=>setView(true));
+if (galleryButton && scaleButton && scaleNote) {
+  galleryButton.addEventListener('click',()=>setView(false));
+  scaleButton.addEventListener('click',()=>setView(true));
+} else {
+  console.warn('Gallery view controls missing; using standard gallery.');
+}
 function showWork(work){
   const image = work.image ? `<img class="dialog-art" src="${escapeHTML(work.image)}" alt="${escapeHTML(work.title)}">` : '<div class="dialog-placeholder">Photograph coming soon</div>';
   const subject = encodeURIComponent(`Inquiry about ${work.title}`);
