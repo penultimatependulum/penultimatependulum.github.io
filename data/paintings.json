@@ -112,5 +112,90 @@
     "marketplace_url": "",
     "published": true,
     "series": "Snake Charmer"
+  },
+  {
+    "catalog_id": "PPS-2026-010",
+    "title": "Very Xenial Raptor",
+    "year": 2026,
+    "dimensions": "60 × 48 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Available",
+    "description": "A dense field of pale and green droplets surrounds a dark central opening, framed by sweeping intersecting trajectories.",
+    "image": "assets/paintings/PPS-2026-010.jpg",
+    "marketplace_url": "",
+    "published": true,
+    "date_completed": "2026-12-05",
+    "artists": [
+      "Scott",
+      "Vera"
+    ]
+  },
+  {
+    "catalog_id": "PPS-2026-011",
+    "title": "Dance of the Narwhals & Unicorns",
+    "year": 2026,
+    "dimensions": "48 × 36 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Available",
+    "description": "A diagonal band of deep green lines crosses sweeping blue-gray trajectories on a pale green ground.",
+    "image": "assets/paintings/PPS-2026-011.jpg",
+    "marketplace_url": "",
+    "published": true,
+    "date_completed": "2026-12-06",
+    "artists": [
+      "Scott",
+      "Vera"
+    ]
+  },
+  {
+    "catalog_id": "PPS-2026-012",
+    "title": "Humongous Dingo Opera",
+    "year": 2026,
+    "dimensions": "48 × 36 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Available",
+    "description": "Interwoven blue-gray and green lines form a broad S-shaped opening across a pale green ground.",
+    "image": "assets/paintings/PPS-2026-012.jpg",
+    "marketplace_url": "",
+    "published": true,
+    "date_completed": "2026-12-06",
+    "artists": [
+      "Scott",
+      "Vera"
+    ]
+  },
+  {
+    "catalog_id": "PPS-2026-013",
+    "title": "Violent Shark Queen",
+    "year": 2026,
+    "dimensions": "48 × 36 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Available",
+    "description": "Pale blue and teal trajectories surround an elongated central opening on a dark ground, punctuated by scattered droplets.",
+    "image": "assets/paintings/PPS-2026-013.jpg",
+    "marketplace_url": "",
+    "published": true,
+    "date_completed": "2026-12-06",
+    "artists": [
+      "Scott",
+      "Vera"
+    ]
+  },
+  {
+    "catalog_id": "PPS-2026-014",
+    "title": "Tyrannic Flamingo Resort",
+    "year": 2026,
+    "dimensions": "48 × 36 inches",
+    "medium": "Latex paint on canvas",
+    "status": "Available",
+    "description": "Sweeping pale blue arcs intersect fans of teal lines, framing an open central shape on a dark ground.",
+    "image": "assets/paintings/PPS-2026-014.jpg",
+    "marketplace_url": "",
+    "published": true,
+    "date_completed": "2026-12-06",
+    "artists": [
+      "Scott",
+      "Vera"
+    ]
   }
 ]
